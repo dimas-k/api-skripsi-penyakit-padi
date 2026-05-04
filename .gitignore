@@ -1,0 +1,22 @@
+venv/
+__pycache__/
+*.pyc
+
+# dataset
+dataset/
+data/
+
+
+
+# notebook
+.ipynb_checkpoints/
+
+# env
+.env
+
+# logs
+logs/
+runs/
+
+# vscode
+.vscode/
